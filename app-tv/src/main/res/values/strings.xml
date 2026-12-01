@@ -5,7 +5,7 @@
   Licensed under the GNU General Public License v3.0 or later. See LICENSE.
 -->
 <resources>
-    <string name="tv_app_name">Quiblo</string>
+    <string name="tv_app_name">Doma TV</string>
 
     <string name="tv_tab_search">Search</string>
     <string name="tv_tab_live">Live</string>
@@ -13,12 +13,12 @@
     <string name="tv_tab_movies">Movies</string>
     <string name="tv_tab_series">Series</string>
     <string name="tv_tab_favourites">Favourites</string>
-    <string name="tv_back_again_to_close">Press back again to close Quiblo</string>
+    <string name="tv_back_again_to_close">Press back again to close Doma TV</string>
     <string name="tv_settings">Settings</string>
 
     <!-- First launch (FREEZE.md Amendment 9). The essential text is here rather than only
          behind the link, because a television has no browser worth using. -->
-    <string name="tv_consent_what_title">Quiblo</string>
+    <string name="tv_consent_what_title">Doma TV</string>
     <string name="tv_consent_what_body">A player for playlists you already have.\n\nIt ships with no channels, no films and no way to find any. If you do not already have a playlist or an IPTV subscription, there is nothing here to watch yet — and this project will not help you find one.</string>
     <string name="tv_consent_next">Next</string>
     <string name="tv_consent_terms_title">Before you start</string>
@@ -43,7 +43,7 @@ Make one on the page below — it is quicker on a phone than on a remote — the
     <string name="tv_consent_metadata_skip">Skip for later</string>
 
     <!-- Profiles -->
-    <string name="tv_profile_welcome">Welcome to Quiblo</string>
+    <string name="tv_profile_welcome">Welcome to Doma TV</string>
     <string name="tv_profile_who">Who is watching?</string>
     <string name="tv_profile_detail">Favourites and what you have half-watched are kept per person. Everything else is shared.</string>
     <string name="tv_profile_add">Add profile</string>
